@@ -1,0 +1,88 @@
+<main class="page">
+  <section class="hero card">
+    <p class="chip">24x7 Fast Water Tanker Supply</p>
+    <h1>Safe Water Delivery For Homes, Apartments, And Sites</h1>
+    <p class="lead">
+      On-time tanker delivery with clean, quality-checked water. Book in under a minute on WhatsApp and get live
+      confirmation directly from the owner.
+    </p>
+
+    <div class="hero-cta">
+      <a
+        class="btn btn-primary"
+        [href]="whatsappLink('Hello, I want to book a water tanker. Please share availability and final price.')"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Book Tanker On WhatsApp
+      </a>
+      <a
+        class="btn btn-outline"
+        [href]="whatsappLink('Hello, I need more details about your water tanker service.')"
+        target="_blank"
+        rel="noopener noreferrer"
+      >
+        Contact Us
+      </a>
+    </div>
+  </section>
+
+  <section class="about card">
+    <h2>About Our Service</h2>
+    <div class="about-grid">
+      <article>
+        <h3>Reliable Delivery</h3>
+        <p>We operate across residential and commercial areas with trained drivers and route tracking.</p>
+      </article>
+      <article>
+        <h3>Clean And Tested</h3>
+        <p>Every tanker is cleaned regularly and filled from approved water sources for safer daily use.</p>
+      </article>
+      <article>
+        <h3>Flexible Scheduling</h3>
+        <p>Choose urgent, same-day, or scheduled delivery slots based on your requirement and location.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="pricing card">
+    <div class="section-head">
+      <h2>Tanker Sizes And Pricing</h2>
+      <p>Transparent rates with no hidden charges. Final quote may vary slightly by distance.</p>
+    </div>
+
+    <div class="plans">
+      <article class="plan" [class.popular]="plan.popular" *ngFor="let plan of plans">
+        <p class="flag" *ngIf="plan.popular">Most Booked</p>
+        <h3>{{ plan.capacity }}</h3>
+        <p class="use">{{ plan.suitableFor }}</p>
+        <p class="price">{{ plan.price }}</p>
+        <p class="eta">{{ plan.eta }}</p>
+        <a
+          class="btn btn-primary full"
+          [href]="whatsappLink('Hello, I want to book the ' + plan.capacity + ' tanker. Please confirm available time slot.')"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Book This Tanker
+        </a>
+      </article>
+    </div>
+  </section>
+
+  <section class="contact card">
+    <h2>Need Water Right Now?</h2>
+    <p>
+      Tap below to open WhatsApp Business and send your location. The owner gets instant notification and confirms
+      delivery quickly.
+    </p>
+    <a
+      class="btn btn-accent"
+      [href]="whatsappLink('Hello, this is urgent. Please send a water tanker to my location as soon as possible.')"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Open WhatsApp Business Chat
+    </a>
+  </section>
+</main>
