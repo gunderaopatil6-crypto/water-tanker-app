@@ -208,6 +208,18 @@ h2 {
   color: var(--muted);
 }
 
+.call-title {
+  margin: 1.2rem 0 0.65rem;
+  font-family: 'Sora', sans-serif;
+  font-size: 1.05rem;
+}
+
+.call-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
 @media (max-width: 640px) {
   .page {
     padding-top: 1.2rem;
