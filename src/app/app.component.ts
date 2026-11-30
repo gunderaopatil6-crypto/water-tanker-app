@@ -17,27 +17,15 @@ type TankerPlan = {
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  readonly ownerPhone = '919611725001';
+  readonly ownerPhone = '919353822931';
+  readonly ownerPhones: string[] = ['9611725001', '9535756087', '9353822931'];
 
   readonly plans: TankerPlan[] = [
     {
-      capacity: '3,000 Liters',
+      capacity: '4,000 Liters',
       suitableFor: 'Small homes and urgent top-ups',
       price: 'INR 900',
       eta: 'Delivered in 60-90 min'
-    },
-    {
-      capacity: '6,000 Liters',
-      suitableFor: 'Apartments and medium properties',
-      price: 'INR 1,600',
-      eta: 'Delivered in 90-120 min',
-      popular: true
-    },
-    {
-      capacity: '12,000 Liters',
-      suitableFor: 'Large sites and commercial usage',
-      price: 'INR 2,950',
-      eta: 'Delivered in 2-3 hours'
     }
   ];
 
