@@ -92,10 +92,16 @@
 }
 
 .about,
+.service-area,
 .pricing,
 .contact {
   margin-top: 1.1rem;
   padding: clamp(1.1rem, 3vw, 2rem);
+}
+
+.service-area p {
+  margin: 0.65rem 0 0;
+  color: var(--muted);
 }
 
 h2 {

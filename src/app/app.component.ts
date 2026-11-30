@@ -17,7 +17,7 @@ type TankerPlan = {
   styleUrl: './app.component.css'
 })
 export class AppComponent {
-  readonly ownerPhone = '919999999999';
+  readonly ownerPhone = '919611725001';
 
   readonly plans: TankerPlan[] = [
     {
