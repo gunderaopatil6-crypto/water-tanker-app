@@ -55,7 +55,7 @@
 
   <section class="pricing card">
     <div class="section-head">
-      <h2>Tanker Sizes And Pricing</h2>
+      <h2>Available Tanker And Pricing</h2>
       <p>Transparent rates with no hidden charges. Final quote may vary slightly by distance.</p>
     </div>
 
@@ -92,5 +92,10 @@
     >
       Open WhatsApp Business Chat
     </a>
+
+    <h3 class="call-title">Call And Book Directly</h3>
+    <div class="call-list">
+      <a class="btn btn-outline" *ngFor="let phone of ownerPhones" [href]="'tel:+91' + phone">Call {{ phone }}</a>
+    </div>
   </section>
 </main>
